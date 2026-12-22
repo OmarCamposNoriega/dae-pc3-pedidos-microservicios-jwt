@@ -1,0 +1,10 @@
+target/
+*.jar
+*.log
+.idea/
+*.iml
+.vscode/
+scripts/logs/
+~$*
+# Notas personales de planificacion
+CR_*
