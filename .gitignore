@@ -8,3 +8,5 @@ scripts/logs/
 ~$*
 # Notas personales de planificacion
 CR_*
+*.zip
+*.pdf

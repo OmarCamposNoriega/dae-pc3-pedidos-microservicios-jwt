@@ -6,7 +6,7 @@ Dos servicios Spring Boot independientes que se comunican por REST. `pedidos-ser
 - **Curso:** Desarrollo de Aplicaciones Web
 - **Estudiante:** Omar Campos Noriega
 
-![Arquitectura](diagrama-arquitectura.png)
+![Arquitectura](evidencias/diagrama-arquitectura.png)
 
 ## Requisitos
 
@@ -114,7 +114,7 @@ mvn -f catalogo-service/pom.xml test
 mvn -f pedidos-service/pom.xml test
 ```
 
-Las capturas de `evidencias/` se generan con `scripts/evidencias.ps1` (Windows y PowerShell 7), que enciende los servicios, ejecuta cada caso en una consola y captura la ventana. Antes hay que compilar ambos servicios con `mvn package` y tener libres los puertos 8081, 8082, 9081 y 9082.
+Las capturas de `evidencias/` se generaron con `scripts/evidencias.ps1`, disponible en el [repositorio](https://github.com/OmarCamposNoriega/dae-pc3-pedidos-microservicios-jwt) (Windows y PowerShell 7), que enciende los servicios, ejecuta cada caso en una consola y captura la ventana. Antes hay que compilar ambos servicios con `mvn package` y tener libres los puertos 8081, 8082, 9081 y 9082.
 
 ## Limitaciones
 
